@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Cytometry In R
+Location: New York, USA
+My Favorite Metal Isotope: 142 Nd
+Previous experience coding: None
+What I hope to Get From This Course: A faster way to plot data
